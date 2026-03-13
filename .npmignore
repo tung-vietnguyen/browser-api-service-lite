@@ -1,0 +1,7 @@
+node_modules
+dist
+coverage
+src/__tests__
+.github
+.vscode
+jest.config.js
